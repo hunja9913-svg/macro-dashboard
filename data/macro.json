@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:09:29.880Z",
+  "updated": "2026-12-26T02:01:14.196Z",
   "indicators": [
     {
       "id": "nasdaq",
@@ -53,10 +53,10 @@
       "id": "usdkrw",
       "name": "원/달러 환율",
       "symbol": "KRW=X",
-      "price": 1333.06,
-      "changePct": -0.24,
-      "weekPct": -0.43,
-      "monthPct": -0.74,
+      "price": 1332.78,
+      "changePct": -0.26,
+      "weekPct": -0.45,
+      "monthPct": -0.76,
       "zone": "중립",
       "note": "평균적 환율 수준.",
       "ok": true
